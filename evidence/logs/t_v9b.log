@@ -1,0 +1,13 @@
+变体: orig(CRC B01C5095), v5(CRC 2E1EA2F5), v9(CRC 881951C4)
+
+=== tgt=350  (K=0.3) ===
+  name   tick   ramp   sidx   G通过     电机位   
+  orig   142    106    2      8/8     -70
+  v5     38     25     2      8/8     -70
+  v9     38     25     2      8/8     -70
+
+=== tgt=0  (K=0.3) ===
+  name   tick   ramp   sidx   G通过     电机位   
+  orig   142    50     1      6/8     7380
+  v5     37     10     5      6/8     1530
+  v9     37     10     5      6/8     1530

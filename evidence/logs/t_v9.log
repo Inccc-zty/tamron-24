@@ -1,0 +1,13 @@
+变体: orig(CRC B01C5095), v5(CRC 2E1EA2F5), v9(CRC 881951C4)
+
+=== tgt=350  (K=0.3) ===
+  name   tick   ramp   sidx   G通过     电机位   
+  orig   142    106    2      8/8     -70
+  v5     FAIL t):   File "PROJECT_ROOT/提速固件开发_v2\03_仿真环境\t_enc.py", line 59, in <module>     sim = L.LensSim(FW, verbose=False, inject_iris=False)   Fil
+  v9     FAIL t):   File "PROJECT_ROOT/提速固件开发_v2\03_仿真环境\t_enc.py", line 59, in <module>     sim = L.LensSim(FW, verbose=False, inject_iris=False)   Fil
+
+=== tgt=0  (K=0.3) ===
+  name   tick   ramp   sidx   G通过     电机位   
+  orig   FAIL :   File "PROJECT_ROOT/提速固件开发_v2\03_仿真环境\t_enc.py", line 59, in <module>     sim = L.LensSim(FW, verbose=False, inject_iris=False)   File 
+  v5     FAIL t):   File "PROJECT_ROOT/提速固件开发_v2\03_仿真环境\t_enc.py", line 59, in <module>     sim = L.LensSim(FW, verbose=False, inject_iris=False)   Fil
+  v9     FAIL t):   File "PROJECT_ROOT/提速固件开发_v2\03_仿真环境\t_enc.py", line 59, in <module>     sim = L.LensSim(FW, verbose=False, inject_iris=False)   Fil

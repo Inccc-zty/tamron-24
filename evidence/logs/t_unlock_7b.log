@@ -1,0 +1,4 @@
+mode=7 target=350 realproto=False v5=False new=False
+  seq=1,2,3,4,5,6,7,8,9,A,B,C,D,E,F,10,11,12,13,14,15,16,17,18,19,1A,1B,1C,1D
+  final=0x1D pos=350 tgt=350 nop=840103 ins=211194000 arrive=287
+  mode_cmd[0x20001DDC]=4 mode_dd[0x20006DE4]=1 mode_ctx[0x20002790]=0 tgt_ctx=0 tgt_cmd=0

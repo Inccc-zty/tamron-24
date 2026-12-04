@@ -1,0 +1,3 @@
+orig     arrive=287 seq_len=29 nop=840103 ins=211.2M final=0x1D tgt=350 pos=350
+v5       arrive=287 seq_len=29 nop=840023 ins=211.0M final=0x1D tgt=350 pos=350
+v5+new   arrive=287 seq_len=29 nop=210023 ins=211.0M final=0x1D tgt=350 pos=350

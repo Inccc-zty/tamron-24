@@ -1,0 +1,214 @@
+
+======================================================================
+### DE0 = 1  (argv=['t_enc.py', 'fw_F051_ver03.bin', '400', '350', '0.02'])
+======================================================================
+fw=fw_F051_ver03.bin  目标=350  K=0.02  模式=闭环
+编码器初值 = 0x40000000  (conv=0)
+
+t=2    上层 0x00 -> 0x01  mode=0 steps=0   sidx=0     rem=0       pos=0       tgt=0       b8=0       arr=1 ramp=0
+t=3    上层 0x01 -> 0x02  mode=0 steps=0   sidx=1     rem=0       pos=0       tgt=0       b8=0       arr=1 ramp=1
+t=4    上层 0x02 -> 0x03  mode=0 steps=19  sidx=1     rem=256     pos=-256    tgt=0       b8=0       arr=0 ramp=2
+t=21   上层 0x03 -> 0x04  mode=0 steps=19  sidx=2     rem=86      pos=-256    tgt=-170    b8=0       arr=0 ramp=19
+t=31   上层 0x04 -> 0x05  mode=0 steps=19  sidx=2     rem=6       pos=-256    tgt=-250    b8=0       arr=1 ramp=29
+t=42   上层 0x05 -> 0x06  mode=0 steps=19  sidx=2     rem=6       pos=-256    tgt=-250    b8=0       arr=1 ramp=40
+t=43   上层 0x06 -> 0x07  mode=0 steps=19  sidx=2     rem=6       pos=-256    tgt=-250    b8=0       arr=1 ramp=41
+t=44   上层 0x07 -> 0x08  mode=0 steps=19  sidx=2     rem=6       pos=-256    tgt=-250    b8=0       arr=1 ramp=42
+t=45   上层 0x08 -> 0x09  mode=0 steps=19  sidx=2     rem=6       pos=-256    tgt=-250    b8=0       arr=1 ramp=43
+t=46   上层 0x09 -> 0x0A  mode=0 steps=35  sidx=2     rem=16390   pos=-16640  tgt=-250    b8=0       arr=0 ramp=44
+t=47   上层 0x0A -> 0x0B  mode=0 steps=35  sidx=2     rem=256     pos=0       tgt=-256    b8=63      arr=1 ramp=45
+t=48   上层 0x0B -> 0x0C  mode=0 steps=35  sidx=3     rem=256     pos=0       tgt=-256    b8=63      arr=1 ramp=46
+t=56   上层 0x0C -> 0x0D  mode=0 steps=35  sidx=7     rem=238     pos=0       tgt=-238    b8=63      arr=1 ramp=50
+t=57   上层 0x0D -> 0x0E  mode=0 steps=9   sidx=7     rem=152     pos=-80     tgt=-232    b8=63      arr=1 ramp=50
+t=74   上层 0x0E -> 0x0F  mode=0 steps=9   sidx=7     rem=50      pos=-80     tgt=-130    b8=63      arr=1 ramp=50
+t=75   上层 0x0F -> 0x10  mode=0 steps=9   sidx=7     rem=44      pos=-80     tgt=-124    b8=63      arr=1 ramp=50
+t=86   上层 0x10 -> 0x11  mode=0 steps=9   sidx=7     rem=80      pos=0       tgt=-80     b8=63      arr=1 ramp=50
+t=87   上层 0x11 -> 0x12  mode=0 steps=35  sidx=7     rem=16458   pos=16384   tgt=-74     b8=63      arr=1 ramp=50
+t=88   上层 0x12 -> 0x13  mode=0 steps=35  sidx=7     rem=68      pos=0       tgt=-68     b8=63      arr=1 ramp=50
+t=89   上层 0x13 -> 0x14  mode=0 steps=35  sidx=7     rem=62      pos=0       tgt=-62     b8=63      arr=1 ramp=50
+t=100  上层 0x14 -> 0x15  mode=0 steps=35  sidx=7     rem=0       pos=0       tgt=0       b8=63      arr=1 ramp=50
+t=101  上层 0x15 -> 0x16  mode=0 steps=9   sidx=7     rem=80      pos=80      tgt=0       b8=63      arr=1 ramp=50
+t=118  上层 0x16 -> 0x17  mode=0 steps=9   sidx=7     rem=0       pos=80      tgt=80      b8=63      arr=1 ramp=50
+t=119  上层 0x17 -> 0x18  mode=0 steps=9   sidx=7     rem=0       pos=80      tgt=80      b8=63      arr=1 ramp=50
+t=130  上层 0x18 -> 0x19  mode=0 steps=9   sidx=7     rem=0       pos=80      tgt=80      b8=63      arr=1 ramp=50
+t=131  上层 0x19 -> 0x1A  mode=0 steps=2   sidx=7     rem=1024    pos=-944    tgt=80      b8=63      arr=1 ramp=50
+t=132  上层 0x1A -> 0x1B  mode=0 steps=2   sidx=2     rem=80      pos=0       tgt=80      b8=-20     arr=0 ramp=51
+t=133  上层 0x1B -> 0x1C  mode=0 steps=2   sidx=2     rem=64      pos=0       tgt=64      b8=-16     arr=0 ramp=52
+t=144  上层 0x1C -> 0x1D  mode=0 steps=2   sidx=2     rem=38      pos=0       tgt=38      b8=-15     arr=0 ramp=63
+
+=== 总览 ===
+上层终态 0x1D  序列 29 段  tick=151
+斜坡调用(0x08036480) = 63   移动启动(0x08036292) = 142   PWM(0x08036C68) = 143
+到位由固件自报: True   结束码[POS+0x12]=0
+
+=== 运动块终值 ===
+  mode   = 0
+  steps  = 2
+  sidx   = 2
+  out    = 4294967294
+  rem    = 38
+  pos    = 0
+  tgt    = 38
+  dist   = 2
+  A      = 24
+  B      = 75
+  C      = 100
+  act1   = 0
+  ptick  = 10
+  cap2   = 2
+  b8     = -15
+  f8     = -117
+  arr    = 0
+  编码器 = 0x40004C00 (conv=38)  model_pos=38
+
+=== 光圈动作轨迹 ===
+  tick=4     上层0x00 目标=350     当前=17512   位移=-17162
+  tick=60    上层0x0C 目标=350     当前=17512   位移=-17162
+
+=== G1-G8 断言 ===
+  ✓ G1 斜坡真在跑                 调用 63 次 / 激活 142 tick
+  ✓ G2 步索引推进                 峰值 sidx=10, 终值=2, 步数上限=2
+  ✓ G3 剩余收敛                  首帧=256 终值=38
+  ✓ G4 行程非零                  [+0xB8] 终值=-15
+  ✓ G5 到位由固件自报               arr=0, 自报=True
+  ✓ G6 29态不回归                序列 29 段
+  ✓ G7 真闭环(目标跟编码器)           corr([+0x20], model_pos)=1.000
+  ✓ G8 无重启抖动                 sidx 递增 15 次 / 29 段
+  通过 8/8
+
+=== PWM 方向分布 ===
+  方向 0 : 25 次
+  方向 2 : 79 次
+  方向 3 : 39 次
+  (方向,幅度档) 分布: {(0, 0): 25, (2, 300): 79, (3, 100): 12, (3, 300): 1, (3, 500): 25, (3, 700): 1}
+=== 编码器 [0x2000744C] 被写记录 ===
+  PC=0802E926 值=0x00000000 (conv=-2097152)
+  PC=0803E546 值=0x00000000 (conv=-2097152)
+  PC=08035F8C 值=0x40000000 (conv=0)
+  PC=08035F8C 值=0x40000000 (conv=0)
+  PC=08035F8C 值=0x40000000 (conv=0)
+  PC=08035F8C 值=0x40000000 (conv=0)
+  PC=08035F8C 值=0x40000000 (conv=0)
+
+=== 诊断计数 ===
+  位置命令回调           6
+  [+0x0C]=1        6
+  159->0D          0
+  追赶0x08036D94     23
+  正常0x08036D20     5
+  到位检查             63
+  清0D              2
+  斜坡init链          4
+  rem写入            142
+  sidx更新           63
+  模式判定0xA6D4       5
+  bootstrap PWM    79
+
+RESULT final=29 tick=151 mode=0 steps=2 sidx=2 b8=-15 arr=0 ramp=63 pwm=143 seq=1,2,3,4,5,6,7,8,9,A,B,C,D,E,F,10,11,12,13,14,15,16,17,18,19,1A,1B,1C,1D
+RESULT2 pos=0 mp=38 wait=3 b8peak=63 tgt=38
+
+======================================================================
+### DE0 = 2  (argv=['t_enc.py', 'fw_F051_ver03.bin', '400', '350', '0.02'])
+======================================================================
+fw=fw_F051_ver03.bin  目标=350  K=0.02  模式=闭环
+编码器初值 = 0x40000000  (conv=0)
+
+t=2    上层 0x00 -> 0x01  mode=0 steps=0   sidx=0     rem=0       pos=0       tgt=0       b8=0       arr=1 ramp=0
+t=3    上层 0x01 -> 0x02  mode=0 steps=0   sidx=1     rem=0       pos=0       tgt=0       b8=0       arr=1 ramp=1
+t=4    上层 0x02 -> 0x03  mode=0 steps=19  sidx=1     rem=256     pos=-256    tgt=0       b8=0       arr=0 ramp=2
+t=21   上层 0x03 -> 0x04  mode=0 steps=19  sidx=4     rem=86      pos=-256    tgt=-170    b8=0       arr=0 ramp=19
+t=31   上层 0x04 -> 0x05  mode=0 steps=19  sidx=2     rem=6       pos=-256    tgt=-250    b8=0       arr=1 ramp=29
+t=42   上层 0x05 -> 0x06  mode=0 steps=19  sidx=2     rem=6       pos=-256    tgt=-250    b8=0       arr=1 ramp=40
+t=43   上层 0x06 -> 0x07  mode=0 steps=19  sidx=2     rem=6       pos=-256    tgt=-250    b8=0       arr=1 ramp=41
+t=44   上层 0x07 -> 0x08  mode=0 steps=19  sidx=2     rem=6       pos=-256    tgt=-250    b8=0       arr=1 ramp=42
+t=45   上层 0x08 -> 0x09  mode=0 steps=19  sidx=2     rem=6       pos=-256    tgt=-250    b8=0       arr=1 ramp=43
+t=46   上层 0x09 -> 0x0A  mode=0 steps=35  sidx=2     rem=16390   pos=-16640  tgt=-250    b8=0       arr=0 ramp=44
+t=47   上层 0x0A -> 0x0B  mode=0 steps=35  sidx=2     rem=256     pos=0       tgt=-256    b8=63      arr=1 ramp=45
+t=48   上层 0x0B -> 0x0C  mode=0 steps=35  sidx=3     rem=256     pos=0       tgt=-256    b8=63      arr=1 ramp=46
+t=56   上层 0x0C -> 0x0D  mode=0 steps=35  sidx=4     rem=238     pos=0       tgt=-238    b8=63      arr=1 ramp=50
+t=57   上层 0x0D -> 0x0E  mode=0 steps=9   sidx=4     rem=152     pos=-80     tgt=-232    b8=63      arr=1 ramp=50
+t=74   上层 0x0E -> 0x0F  mode=0 steps=9   sidx=4     rem=50      pos=-80     tgt=-130    b8=63      arr=1 ramp=50
+t=75   上层 0x0F -> 0x10  mode=0 steps=9   sidx=4     rem=44      pos=-80     tgt=-124    b8=63      arr=1 ramp=50
+t=86   上层 0x10 -> 0x11  mode=0 steps=9   sidx=4     rem=80      pos=0       tgt=-80     b8=63      arr=1 ramp=50
+t=87   上层 0x11 -> 0x12  mode=0 steps=35  sidx=4     rem=16458   pos=16384   tgt=-74     b8=63      arr=1 ramp=50
+t=88   上层 0x12 -> 0x13  mode=0 steps=35  sidx=4     rem=68      pos=0       tgt=-68     b8=63      arr=1 ramp=50
+t=89   上层 0x13 -> 0x14  mode=0 steps=35  sidx=4     rem=62      pos=0       tgt=-62     b8=63      arr=1 ramp=50
+t=100  上层 0x14 -> 0x15  mode=0 steps=35  sidx=4     rem=0       pos=0       tgt=0       b8=63      arr=1 ramp=50
+t=101  上层 0x15 -> 0x16  mode=0 steps=9   sidx=4     rem=80      pos=80      tgt=0       b8=63      arr=1 ramp=50
+t=118  上层 0x16 -> 0x17  mode=0 steps=9   sidx=4     rem=0       pos=80      tgt=80      b8=63      arr=1 ramp=50
+t=119  上层 0x17 -> 0x18  mode=0 steps=9   sidx=4     rem=0       pos=80      tgt=80      b8=63      arr=1 ramp=50
+t=130  上层 0x18 -> 0x19  mode=0 steps=9   sidx=4     rem=0       pos=80      tgt=80      b8=63      arr=1 ramp=50
+t=131  上层 0x19 -> 0x1A  mode=0 steps=2   sidx=4     rem=1024    pos=-944    tgt=80      b8=63      arr=1 ramp=50
+t=132  上层 0x1A -> 0x1B  mode=0 steps=2   sidx=2     rem=80      pos=0       tgt=80      b8=-20     arr=0 ramp=51
+t=133  上层 0x1B -> 0x1C  mode=0 steps=2   sidx=1     rem=64      pos=0       tgt=64      b8=-16     arr=0 ramp=52
+t=144  上层 0x1C -> 0x1D  mode=0 steps=2   sidx=1     rem=41      pos=0       tgt=41      b8=-13     arr=0 ramp=63
+
+=== 总览 ===
+上层终态 0x1D  序列 29 段  tick=151
+斜坡调用(0x08036480) = 63   移动启动(0x08036292) = 142   PWM(0x08036C68) = 143
+到位由固件自报: True   结束码[POS+0x12]=0
+
+=== 运动块终值 ===
+  mode   = 0
+  steps  = 2
+  sidx   = 1
+  out    = 4294967295
+  rem    = 41
+  pos    = 0
+  tgt    = 41
+  dist   = 2
+  A      = 24
+  B      = 75
+  C      = 100
+  act1   = 0
+  ptick  = 10
+  cap2   = 1
+  b8     = -13
+  f8     = -100
+  arr    = 0
+  编码器 = 0x40005200 (conv=41)  model_pos=41
+
+=== 光圈动作轨迹 ===
+  tick=4     上层0x00 目标=350     当前=17512   位移=-17162
+  tick=60    上层0x0C 目标=350     当前=17512   位移=-17162
+
+=== G1-G8 断言 ===
+  ✓ G1 斜坡真在跑                 调用 63 次 / 激活 142 tick
+  ✓ G2 步索引推进                 峰值 sidx=9, 终值=1, 步数上限=2
+  ✓ G3 剩余收敛                  首帧=256 终值=41
+  ✓ G4 行程非零                  [+0xB8] 终值=-13
+  ✓ G5 到位由固件自报               arr=0, 自报=True
+  ✓ G6 29态不回归                序列 29 段
+  ✓ G7 真闭环(目标跟编码器)           corr([+0x20], model_pos)=1.000
+  ✓ G8 无重启抖动                 sidx 递增 7 次 / 29 段
+  通过 8/8
+
+=== PWM 方向分布 ===
+  方向 0 : 25 次
+  方向 2 : 79 次
+  方向 3 : 39 次
+  (方向,幅度档) 分布: {(0, 0): 25, (2, 300): 79, (3, 100): 12, (3, 300): 1, (3, 500): 25, (3, 700): 1}
+=== 编码器 [0x2000744C] 被写记录 ===
+  PC=0802E926 值=0x00000000 (conv=-2097152)
+  PC=0803E546 值=0x00000000 (conv=-2097152)
+  PC=08035F8C 值=0x40000000 (conv=0)
+  PC=08035F8C 值=0x40000000 (conv=0)
+  PC=08035F8C 值=0x40000000 (conv=0)
+  PC=08035F8C 值=0x40000000 (conv=0)
+  PC=08035F8C 值=0x40000000 (conv=0)
+
+=== 诊断计数 ===
+  位置命令回调           6
+  [+0x0C]=1        6
+  159->0D          0
+  追赶0x08036D94     24
+  正常0x08036D20     5
+  到位检查             63
+  清0D              2
+  斜坡init链          4
+  rem写入            142
+  sidx更新           63
+  模式判定0xA6D4       5
+  bootstrap PWM    79
+
+RESULT final=29 tick=151 mode=0 steps=2 sidx=1 b8=-13 arr=0 ramp=63 pwm=143 seq=1,2,3,4,5,6,7,8,9,A,B,C,D,E,F,10,11,12,13,14,15,16,17,18,19,1A,1B,1C,1D
+RESULT2 pos=0 mp=41 wait=3 b8peak=63 tgt=41

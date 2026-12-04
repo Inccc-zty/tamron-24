@@ -1,0 +1,44 @@
+# ===== 厂商固件与二进制（绝不上传）=====
+*.bin
+*.dat
+*.fdat
+*.hex
+*.elf
+*.img
+*.tar
+*.jar
+*.exe
+*.dll
+*.pdb
+*.so
+*.dylib
+*.a
+*.lib
+*.o
+*.pyc
+__pycache__/
+
+# ===== 第三方工具链 =====
+tools/
+ghidra/
+jdk/
+openocd/
+radare2/
+stlink/
+
+# ===== 密钥与凭据 =====
+*.key
+*.pem
+*_KEY*
+keys_pool.py
+crack.py
+gen1_keystream_recover.py
+腾龙固件双通道解密脚本.py
+duo_loop.py
+
+# ===== 本地与个人 =====
+.workbuddy/
+双智能体协作环/
+*.log.tmp
+_thumbs.db
+.DS_Store

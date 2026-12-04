@@ -1,0 +1,14 @@
+[sim] boot 完成: 进入主调度循环 0x0802E41A (cycles=74000, 下个 tick 对齐到 144000, IRQ使能=[23, 35, 36, 51, 60, 80])
+[sim] 停止: max_cycles | cycles=400000 | vtick=4 | 安全点=0 | 激励=0 | pending_tick=0 | PC=0x0802E518 | 墙钟 0.1s
+=== boot 后 init 链命中 ===
+  08033776 fn_init_33776    : 0
+  0803383A fn_sm_3383A      : 0
+  080338EC fn_call_338EC    : 0
+  08034ED0 iris_start       : 0
+  0802E046 gate_2E046       : 0
+  0802DFF4 gate_2DFF4       : 10
+  08039FB0 winstamp_39FB0   : 0
+  08039E6C setFF_39E6C      : 0
+  08039E74 setFF_39E74      : 0
+  终态 PC=0802E518  状态[0x20007E74]=0  one-shot[0x200083F0]=0
+  关键事件 r0: []

@@ -1,0 +1,57 @@
+"""Search for calls to focus homing 0x3A53C with r0=0xFFFF.
+Also search for all uses of 0x2DF5C (config send).
+And find what calls 0x3B6C8 (the iris boot function)."""
+from capstone import *
+import struct
+from Crypto.Cipher import AES
+
+KEY = bytes.fromhex('E3B0C44298FC1C149AFBF4C8996FB924')
+SRC = r'PROJECT_ROOT/FirmwareData_user_AF051SF_LENS_B0202_M0301.dat'
+
+d = open(SRC, 'rb').read()
+off = 8
+chunks = {}
+while off + 8 <= len(d):
+    ln = struct.unpack_from('>I', d, off)[0]
+    cc = d[off+4:off+8].decode('latin1')
+    chunks[cc] = d[off+8:off+8+ln]
+    off += 8 + ln
+    if cc == 'DEND': break
+
+fdat = chunks['FDAT']
+plain = bytearray()
+for i in range(0, len(fdat), 1024):
+    dec = AES.new(KEY, AES.MODE_ECB).decrypt(fdat[i:i+1024])
+    size = struct.unpack_from('<H', dec, 2)[0] & 0x7FFF
+    plain += dec[4:4+size]
+
+BIN_START = 0x1F600
+b = bytes(plain[BIN_START:])
+md = Cs(CS_ARCH_ARM, CS_MODE_THUMB)
+
+# Use capstone to find all BL instructions and their targets
+# Scan the whole binary
+print("=== All BL targets in motor code range (0x30000-0x40000) ===")
+for i in range(0x30000, 0x40000, 2):
+    hw = struct.unpack_from('<H', b, i)[0]
+    if (hw & 0xF800) == 0xF000:
+        hw2 = struct.unpack_from('<H', b, i+2)[0]
+        if (hw2 & 0xD000) == 0xD000:
+            # Thumb-2 BL
+            s = (hw >> 10) & 1
+            imm10 = hw & 0x3FF
+            j1 = (hw2 >> 13) & 1
+            j2 = (hw2 >> 11) & 1
+            imm11 = hw2 & 0x7FF
+            i1 = (~j1 ^ s) & 1
+            i2 = (~j2 ^ s) & 1
+            offset = (i1 << 22) | (i2 << 21) | (imm10 << 12) | (imm11 << 1)
+            if s:
+                offset -= (1 << 23)
+            target = (i + 4 + offset) & 0xFFFFFFFF
+            if target in (0x3A53C, 0x2DF5C, 0x3B6C8, 0x3A7D0, 0x3A756, 0x37E48):
+                # Get context
+                print(f"\n  0x{i:05X}: BL 0x{target:05X}")
+                for ins in md.disasm(b[max(0,i-10):i+4], max(0,i-10)):
+                    m = " <-- BL" if ins.address == i else ""
+                    print(f"    0x{ins.address:05X}: {ins.bytes.hex(' '):20s} {ins.mnemonic} {ins.op_str}{m}")

@@ -1,0 +1,6 @@
+[ck] boot OK
+[ck] fire_command OK
+[ck] t=0 upper=0x00 phase=6 st50=1
+[ck] t=50 upper=0x0A phase=6 st50=1
+[ck] t=100 upper=0x0A phase=6 st50=1
+[ck] t=150 upper=0x0A phase=6 st50=1
